@@ -11,7 +11,7 @@ A full-featured rental property listing platform for Nepal, built with Flask, Po
 - **User dashboard**: Save favorites, roommate profile, messages
 - **Admin panel**: Verify properties & owners, manage users, handle reports
 - **Reviews & Ratings**: Users can review properties
-- **Messaging**: Tenants can contact property owners directly
+- **Messaging**: Tenants can contact property owners directly(Web-only)
 - **Report system**: Report suspicious listings
 
 ## Project Structure
